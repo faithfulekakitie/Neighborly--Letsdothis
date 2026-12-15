@@ -35,7 +35,7 @@ function renderEvents(list) {
   for (var i = 0; i < list.length; i++) {
     var ev = list[i];
     var status;
-    if (ev.spotsLeft = 0) {
+    if (ev.spotsLeft == 0) {
       status = 'Full';
     } else {
       status = ev.spotsLeft + ' spots left';
@@ -121,7 +121,7 @@ document.getElementById('rsvp-form').addEventListener('submit', function (e) {
   }
 
   rsvps.push({ name: name, email: email, event: ev.title });
-  localStorage.setItem('rsvps', rsvps);
+  localStorage.setItem('rsvps', JSON.stringify(rsvps));
 
   document.getElementById('success').innerHTML = 'Thanks ' + name + ', see you there!';
   renderRecent();
