@@ -51,7 +51,8 @@ who it affects:  users who use incorrect case
 severity: medium     and why: poor user experience
 
 Issue 5
-what is wrong:  the buttons- all, workshops, social and sports - glitches 
+what is wrong:  the buttons- all, workshops, social and sports - glitches
+Where: HTML and JS
 evidence:<button class="filter-btn" data-category="Workshop"><span>Workshops</span></button>
 
 buttons[b].addEventListener('click', function (e) {
@@ -92,11 +93,11 @@ who it affects: all site visitors
 severity:  high    and why: visitors think every single event is sold out and this will lead to low turnout and sign ups in the future.
 
 Issue 8 
-what is wrong: Recent RSVPs is not displaying details under it
+what is wrong: Recent RSVPs button does not display details
 where: JS
 evidence: line 124
 who it affects: Site users who are unable to confirm/view their reservations.
-severity: medium      and why:
+severity: medium      and why: UI experience
 
 Issue 9
 what is wrong: RSVP text box(Anything we should know) has a different font
@@ -121,3 +122,9 @@ where: HTML, CSS
 evidence: lighthouse scores
 who it affects: visitors whp use screen readers. phones and only keyboard
 severity: high      and why:makes navigatin diffcult and unusable by users who need accomodations
+
+light house score
+performance- 86
+accessibility- 91
+best practices- 96
+seo- 91
